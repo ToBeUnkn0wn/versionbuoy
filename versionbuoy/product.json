@@ -1,0 +1,1 @@
+{"slug":"versionbuoy","title":"VersionBuoy · A release inbox for your stack","description":"Follow GitHub releases, npm packages and PyPI versions in one browser. Import public dependencies, review changes and export a Markdown digest.","connect":["https://api.github.com","https://registry.npmjs.org","https://pypi.org"]}
